@@ -1,8 +1,7 @@
 payload:
   # 匹配后缀
-  #可乐
-  - DOMAIN-SUFFIX,emby.misaka.si
-  - DOMAIN-SUFFIX,ct.speedtest.sarl
+  #织象 Emby
+  - DOMAIN-SUFFIX,watch.vegatela.com
   #守候SNTP
   - DOMAIN-SUFFIX,lite.cn2gias.uk
   - DOMAIN-SUFFIX,std.cn2gias.uk
