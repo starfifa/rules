@@ -40,6 +40,8 @@ payload:
   - DOMAIN-SUFFIX,eb.atrct.cn
   #etflix
   - DOMAIN-SUFFIX,goemby.entertang.work
+  #etflix
+  - DOMAIN-SUFFIX,cf.imetyou.top
 
   
   #FWorks Network Emby
