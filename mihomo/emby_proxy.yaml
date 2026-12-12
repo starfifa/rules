@@ -16,8 +16,8 @@ payload:
   - DOMAIN-SUFFIX,emby-npo.hohai.eu.org
   - DOMAIN-SUFFIX,hohai.eu.org
   #茶百道
-  - DOMAIN-SUFFIX,emby.teawaya.com
-  - DOMAIN-SUFFIX,emby.chapanda.site
+  - DOMAIN-SUFFIX,live.chapanda.site
+  - DOMAIN-SUFFIX,live.chapanda.sbs
   #非越推流地址
   - DOMAIN-SUFFIX,media.emby.pro
   #予初
