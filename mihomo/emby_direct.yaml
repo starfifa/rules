@@ -24,5 +24,7 @@ payload:
   - DOMAIN-SUFFIX,emby.kingemby.com
   #FWorks Network Emby
   - DOMAIN-SUFFIX,fworks-emby.webn.cc
+  #予初
+  - DOMAIN-SUFFIX,yuchu.tv
  
   
