@@ -22,7 +22,7 @@ payload:
   - DOMAIN-SUFFIX,media.emby.pro
   - DOMAIN-SUFFIX,cf.sfcj.org
   #予初
-  - DOMAIN-SUFFIX,yuchu.tv
+  #- DOMAIN-SUFFIX,yuchu.tv
   - DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
   - DOMAIN-SUFFIX,emby.yusen.us.ci
   - DOMAIN-SUFFIX,embya.yusen.cyou
